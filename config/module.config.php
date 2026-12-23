@@ -5,7 +5,7 @@ namespace Robots;
 return [
     'controllers' => [
         'factories' => [
-            Controller\RobotsController::class => Service\Controller\RobotsControllerFactory::class
+            Controller\RobotsController::class => Service\Controller\RobotsControllerFactory::class,
         ],
     ],
     'router' => [
@@ -25,9 +25,7 @@ return [
     ],
     'form_elements' => [
         'invokables' => [
-            'Robots\Form\ConfigForm' => Form\ConfigForm::class
+            'Robots\Form\ConfigForm' => Form\ConfigForm::class,
         ],
     ],
 ];
-
-?>

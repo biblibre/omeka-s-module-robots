@@ -7,7 +7,7 @@ use Laminas\Form\Element;
 class ConfigForm extends Form
 {
     protected $label = 'Robots';
-    
+
     public function init()
     {
         $this->add([
@@ -23,5 +23,3 @@ class ConfigForm extends Form
         ]);
     }
 }
-
-?>

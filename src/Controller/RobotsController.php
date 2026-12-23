@@ -12,19 +12,19 @@ class RobotsController extends AbstractActionController
      * @var Omeka\Settings\Settings
      */
     protected $settings;
-    
+
     public function __construct(Settings $settings)
     {
         $this->settings = $settings;
     }
-    
-    public function robotsAction() : Response
+
+    public function robotsAction(): Response
     {
         $content = $this->settings->get("robots_content");
-        
+
         $response = $this->getResponse();
         $response->setContent($content);
-        
+
         return $response;
     }
 }

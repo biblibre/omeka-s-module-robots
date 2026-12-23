@@ -23,14 +23,14 @@ class Module extends AbstractModule
      * {@inheritDoc}
      * @see \Omeka\Module\AbstractModule::onBootstrap()
      */
-    public function onBootstrap(MvcEvent $event) : void
+    public function onBootstrap(MvcEvent $event): void
     {
         parent::onBootstrap($event);
 
         $this->addAclRules();
     }
 
-    protected function addAclRules() : void
+    protected function addAclRules(): void
     {
         /** @var \Omeka\Permissions\Acl $acl */
         $services = $this->getServiceLocator();
@@ -40,7 +40,7 @@ class Module extends AbstractModule
         $acl->allow(
             null,
             [
-                \Robots\Controller\RobotsController::class
+                \Robots\Controller\RobotsController::class,
             ]
         );
     }
@@ -66,5 +66,3 @@ class Module extends AbstractModule
         $settings->set('robots_content', $controller->params()->fromPost('robots_content'));
     }
 }
-
-?>
